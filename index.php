@@ -1,11 +1,11 @@
 <?php
 try
 {
-    include 'includes/DatabaseConnection.php';
-    include 'includes/DatabaseFunctions.php';
+    include '../includes/DatabaseConnection.php';
+    include '../includes/DatabaseFunctions.php';
 
     $questions = allQuestions($pdo);
-    $title     = 'Questions';
+    $title     = 'Manage questions';
 
     ob_start();
     include 'templates/questions.html.php';
