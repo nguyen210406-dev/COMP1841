@@ -1,0 +1,22 @@
+body { font-family: Arial, sans-serif; margin: 0; }
+header { background: #336699; color: #fff; padding: 10px 20px; }
+header h1 { margin: 0; }
+nav { background: #eee; padding: 8px 20px; }
+nav a { margin-right: 15px; text-decoration: none; color: #336699; }
+main { padding: 20px; max-width: 800px; }
+footer { background: #eee; padding: 10px 20px; color: #666; font-size: .9em; }
+blockquote { border-left: 3px solid #336699; margin: 10px 0; padding: 5px 15px; background: #f9f9f9; }
+label { display: block; margin-top: 10px; font-weight: bold; }
+textarea, select, input[type=text], input[type=email] { display: block; margin: 5px 0 10px; width: 100%; max-width: 400px; padding: 5px; }
+form.inline { display: inline; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; }
+th { background: #eee; }
+img { max-width: 100%; height: auto; margin-top: 8px; }
+.errors { background: #fdecea; color: #8c1d18; border: 1px solid #f5c2be; padding: 5px 15px; margin-bottom: 15px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 10px; top: 10px; background: #fff; padding: 6px; }
+a:focus, input:focus, select:focus, textarea:focus { outline: 3px solid #f0a500; }
+nav a { display: inline-block; padding: 4px 0; }
+.table-wrap { overflow-x: auto; }
+@media (max-width: 600px) { main { padding: 12px; } nav a { margin-right: 10px; } }
